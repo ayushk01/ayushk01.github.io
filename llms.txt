@@ -1,35 +1,33 @@
 # Ayush Kashyap — Full-stack Software Engineer · Web, Mobile & AI
 
-> Full-stack software engineer who ships production systems end to end — web, mobile and AI —
-> and makes complicated systems simple: to use, to ship, to scale. Writing code since 9th grade;
-> 4+ years professional (from Mar 2022: Intern → SDE → SDE II (Tech Lead); 3+ years full-time;
-> leads the dev team), plus freelance and part-time client work before that. His flagship work
-> is in healthcare: he is the #1 all-time contributor to the core frontend of a multi-tenant,
-> white-label EHR/SaaS (web + iOS/Android on AWS) and one of the principal contributors to the
-> core platform. It serves 2,000+ active clinics, thousands of doctors, and hundreds of thousands
-> of patients across 100+ specialties, processing tens of thousands of appointments a month.
+> Software engineer and tech lead who builds healthcare software and measures where AI gets it wrong.
+> 5+ years building software, 3+ full-time (from Mar 2022: Intern → SDE → SDE II (Tech Lead)), plus
+> freelance and part-time client work. #1 all-time contributor to the core frontend of a multi-tenant,
+> white-label EHR/SaaS (web + iOS/Android on AWS), one of the principal contributors to the core
+> platform, and lead of the engineering team. 2,000+ registered clinics and hospitals, hundreds of
+> thousands of patients, 100+ specialties.
 > Stack: TypeScript, JavaScript, Python, Dart · React, Next.js, React Native, Flutter · Node.js,
 > Express, Flask, Socket.io, Redis · MySQL, PostgreSQL · AWS (ECS, EC2, S3, CloudWatch, Polly,
 > Translate) · LLM integration, speech-to-text · FHIR R4/HL7/ABDM.
 > Open to software engineering roles (full-stack, backend, mobile, AI application).
-> Based in Indore, India · open to relocating anywhere in India, or remote · available immediately.
+> Based in Indore, India · open to remote, anywhere in India, or abroad.
 
 ## Highlights
-- Architected and operates a multi-tenant healthtech EHR platform: one product serving 2,000+ active clinics, thousands of doctors, and hundreds of thousands of patients across 100+ specialties, with per-tenant isolation and a white-label layer of dozens of custom-branded deployments — no per-client forks.
+- Architected and operates a multi-tenant healthtech EHR platform: one product with 2,000+ registered clinics and hospitals and hundreds of thousands of patients across 100+ specialties, and dozens of custom-branded deployments — no per-client forks.
 - Implemented FHIR R4 / HL7 interoperability for India's National Digital Health Mission (NDHM / ABDM).
-- Leads the clinical-AI and speech work (Python): an AI medical scribe, live with a pilot group of clinicians (some AI features in production); led the team's speech-model (Whisper) fine-tuning.
+- Built a feature that turns a doctor's dictation into a draft prescription, which the doctor edits and saves. Tested with a few doctors, not released.
 - Shipped clinician + patient apps (React Native) live on the App Store & Play Store — Hermes, Fastlane, OTA updates.
-- Tech lead: consolidated the repositories into one GitHub organisation, set up automatic deployment on every merge across the platform, AWS cost-optimisation, and a major React Native upgrade.
-- Open source: fhir-notecheck — https://github.com/ayushk01/fhir-notecheck
+- Tech lead: consolidated the repositories into one GitHub organisation, set up automatic deployment on merge for the web app and backend, AWS cost-optimisation, and a major React Native upgrade.
+- Open source: fhir-notecheck — plants known errors in 290 synthetic clinical notes and measures how many a checker catches, and its false alarms. https://github.com/ayushk01/fhir-notecheck
 - Built Letsdrive end to end, solo (independent client project, 2024–25) — a carpooling + peer-to-peer car-rental marketplace across three codebases (Flutter mobile, TypeScript/Express/Prisma backend with a 13-model schema, Next.js admin).
 
 ## Pages
 - [Home](https://ayushk01.github.io/): identity, selected work, and what he does.
-- [Work](https://ayushk01.github.io/work): case studies (the EHR platform, Letsdrive, Verbatim, and more).
-- [Work with me](https://ayushk01.github.io/hire): open to software engineering roles (full-stack, backend, mobile) — based in Indore, India · open to relocating anywhere in India, or remote · available immediately.
+- [Work](https://ayushk01.github.io/work): case studies (the EHR platform, fhir-notecheck, Letsdrive, Verbatim, and more).
+- [Work with me](https://ayushk01.github.io/hire): open to software engineering roles (full-stack, backend, mobile, AI application) — based in Indore, India · open to remote, anywhere in India, or abroad.
 - [CV](https://ayushk01.github.io/cv): experience, skills, and selected work.
 - [Résumé (PDF)](https://ayushk01.github.io/resume.pdf)
-- [AI case study (PDF)](https://ayushk01.github.io/Ayush-Kashyap-AI-Case-Study.pdf): shipping an ambient AI medical scribe clinicians trust.
+- [fhir-notecheck](https://ayushk01.github.io/work/fhir-notecheck): how well mistakes in AI-written clinical notes can be caught.
 - [Verbatim — live demo](https://findingleads-pied.vercel.app): side project — AI feedback-intelligence (React, serverless, Gemini).
 - [Notes](https://ayushk01.github.io/notes): technical writing.
 
